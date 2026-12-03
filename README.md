@@ -30,10 +30,10 @@ The table shows the planned design. The list below shows what is finished.
 - [x] Departments, groups and staff accounts
 - [x] Accounts created in bulk from a CSV with PowerShell
 - [x] FD-PC01 joined to the domain, and a front desk user logged in
-- [ ] Department folders with permissions
-- [ ] Print server
-- [ ] Group Policy: drives, printers, screen lock, USB blocking
-- [ ] Backup and restore
+- [x] Department folders with permissions
+- [x] Print server
+- [x] Group Policy: drives, printers, screen lock, USB blocking
+- [x] Backup and restore
 - [ ] Support tickets: break, find the cause, fix, document
 - [ ] Remote monitoring and updates
 - [ ] IP camera and recording software
