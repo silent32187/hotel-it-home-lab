@@ -1,0 +1,9 @@
+# Virtual machine files and installers are too big and must not be uploaded
+*.iso
+*.vdi
+*.vhd
+*.vhdx
+*.vmdk
+*.vbox
+*.vbox-prev
+*.ova
